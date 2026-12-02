@@ -169,7 +169,6 @@ outputs/
 analysis_results/
 venv_cellpose4/
 .DS_Store
-*.ipynb
 notebooks/
 .jupyter_runtime/
 .pip-tools-cache/
